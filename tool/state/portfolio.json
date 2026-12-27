@@ -416,9 +416,9 @@
   "exposure_date": "",
   "name": "楽天・プラス・NASDAQ-100",
   "proxy": "QQQ",
-  "target_yen": 110280,
-  "unit_yen": 109478.14383229986,
-  "vol": 0.4403374425215278
+  "target_yen": 110829,
+  "unit_yen": 110159.91842297371,
+  "vol": 0.28850444395201835
  },
  "events": [
   {
