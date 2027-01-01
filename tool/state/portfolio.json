@@ -1,9 +1,9 @@
 {
- "cash_yen": 82757,
+ "cash_yen": 87757,
  "cash_note": "手動で設定",
  "cash_confirmed": true,
  "monthly_add_yen": 10000,
- "last_monthly_add": "2026-12",
+ "last_monthly_add": "2027-01",
  "alloc_us": 0.5,
  "positions": [
   {
@@ -12,8 +12,8 @@
    "ticker": "NDX100",
    "code": "NDX100",
    "name": "楽天・プラス・NASDAQ-100",
-   "shares": 1.025343,
-   "entry_price": 116058.71152405198,
+   "shares": 1.070732,
+   "entry_price": 115808.65799052086,
    "entry_date": "2026-10-05",
    "stop": null,
    "status": "open",
@@ -408,6 +408,28 @@
    "fill_price": 103857.63740655035,
    "fill_shares": 0.048143,
    "fill_date": "2026-12-02"
+  },
+  {
+   "id": "o-46c2df30",
+   "date": "2027-01-02",
+   "side": "buy",
+   "market": "fund",
+   "ticker": "NDX100",
+   "code": "NDX100",
+   "name": "楽天・プラス・NASDAQ-100",
+   "shares": 0.045389,
+   "ref_price": 110159.91842297371,
+   "stop": null,
+   "reason": "毎月の積立（iGrow）",
+   "status": "auto",
+   "position_id": "p-72b71ff9",
+   "fx": null,
+   "note": "iGrowの積立で買えたものとして記録",
+   "proxy": "QQQ",
+   "amount_yen": 5000,
+   "fill_price": 110159.91842297371,
+   "fill_shares": 0.045389,
+   "fill_date": "2027-01-02"
   }
  ],
  "us": {
@@ -488,6 +510,14 @@
   {
    "date": "2026-12-02",
    "text": "自動記録: 買 楽天・プラス・NASDAQ-100 5,000円"
+  },
+  {
+   "date": "2027-01-02",
+   "text": "毎月の積み増し +10,000円 → 現金 92,757円"
+  },
+  {
+   "date": "2027-01-02",
+   "text": "自動記録: 買 楽天・プラス・NASDAQ-100 5,000円"
   }
  ],
  "history": [
@@ -560,6 +590,11 @@
    "date": "2026-12-26",
    "total_yen": 221259,
    "cash_yen": 82757
+  },
+  {
+   "date": "2027-01-02",
+   "total_yen": 229366,
+   "cash_yen": 87757
   }
  ]
 }
